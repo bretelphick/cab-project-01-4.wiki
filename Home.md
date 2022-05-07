@@ -15,3 +15,6 @@ Click [here](https://github.com/bretelphick/cab-project-01-4/blob/main/doc/3/dat
 Click [here](https://github.com/bretelphick/cab-project-01-4/blob/main/doc/4/stage_iv.pdf) to see the database design document.<br />
 Click [here](https://github.com/bretelphick/cab-project-01-4/blob/main/doc/5a/database_model.pdf) to see the database model document from stage Va.<br />
 Click [here](https://github.com/bretelphick/cab-project-01-4/blob/main/doc/5b/database_model.pdf) to see the database model document from stage Vb.<br />
+
+## Source Code
+Click [here](https://github.com/bretelphick/cab-project-01-4/tree/main/src) to go to the root directory of our source code.
